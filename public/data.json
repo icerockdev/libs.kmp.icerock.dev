@@ -7054,7 +7054,7 @@
    "full_name": "icerockdev/moko-resources",
    "html_url": "https://github.com/icerockdev/moko-resources",
    "description": "Resources access for mobile (android & ios) Kotlin Multiplatform development",
-   "stars_count": 1353,
+   "stars_count": 1354,
    "watchers_count": 14,
    "issues_count": 166,
    "forks_count": 137,
@@ -37379,7 +37379,7 @@
    "full_name": "Kotlin/kotlinx.coroutines",
    "html_url": "https://github.com/Kotlin/kotlinx.coroutines",
    "description": "Library support for Kotlin coroutines ",
-   "stars_count": 13817,
+   "stars_count": 13818,
    "watchers_count": 287,
    "issues_count": 349,
    "forks_count": 1954,
@@ -39226,10 +39226,10 @@
    "full_name": "ktorio/ktor",
    "html_url": "https://github.com/ktorio/ktor",
    "description": "Framework for quickly creating connected applications in Kotlin with minimal effort",
-   "stars_count": 14585,
-   "watchers_count": 182,
+   "stars_count": 14588,
+   "watchers_count": 186,
    "issues_count": 137,
-   "forks_count": 1334,
+   "forks_count": 1335,
    "license": "Apache License 2.0",
    "topics": [
     "async",
@@ -200544,7 +200544,7 @@
    "full_name": "reduxkotlin/redux-kotlin",
    "html_url": "https://github.com/reduxkotlin/redux-kotlin",
    "description": "Redux implementation for Kotlin (supports multiplatform JVM, native, JS, WASM)",
-   "stars_count": 513,
+   "stars_count": 514,
    "watchers_count": 7,
    "issues_count": 34,
    "forks_count": 37,
@@ -203955,10 +203955,10 @@
    "full_name": "sqldelight/sqldelight",
    "html_url": "https://github.com/sqldelight/sqldelight",
    "description": "SQLDelight - Generates typesafe Kotlin APIs from SQL",
-   "stars_count": 6904,
+   "stars_count": 6905,
    "watchers_count": 118,
-   "issues_count": 372,
-   "forks_count": 584,
+   "issues_count": 373,
+   "forks_count": 585,
    "license": "Apache License 2.0",
    "topics": [
     "kotlin-multiplatform",
@@ -239973,7 +239973,7 @@
    "full_name": "lysine-dev/okio",
    "html_url": "https://github.com/lysine-dev/okio",
    "description": "A modern I/O library for Android, Java, and Kotlin Multiplatform.",
-   "stars_count": 9053,
+   "stars_count": 9054,
    "watchers_count": 263,
    "issues_count": 112,
    "forks_count": 1239,
@@ -250352,8 +250352,8 @@
   "groupId": "dev.gitlive",
   "artifactId": "firebase-app",
   "path": "dev.gitlive:firebase-app",
-  "latestVersion": "3.0.0-beta1",
-  "lastUpdated": "20261109101754",
+  "latestVersion": "3.0.0-rc1",
+  "lastUpdated": "20261130050934",
   "versions": [
    {
     "version": "0.1.0-beta",
@@ -253840,6 +253840,129 @@
       "platform": "wasm"
      }
     }
+   },
+   {
+    "version": "3.0.0-rc1",
+    "mpp": true,
+    "gradle": "8.14.3",
+    "kotlin": "2.4.21",
+    "targets": {
+     "metadataApiElements": {
+      "platform": "common"
+     },
+     "metadataSourcesElements": {
+      "platform": "common"
+     },
+     "swiftPMDependenciesMetadataElements": {},
+     "releaseApiElements-published": {
+      "platform": "androidJvm"
+     },
+     "releaseRuntimeElements-published": {
+      "platform": "androidJvm"
+     },
+     "releaseSourcesElements-published": {
+      "platform": "androidJvm"
+     },
+     "iosArm64ApiElements-published": {
+      "platform": "native",
+      "target": "ios_arm64"
+     },
+     "iosArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "ios_arm64"
+     },
+     "iosArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "ios_arm64"
+     },
+     "iosSimulatorArm64ApiElements-published": {
+      "platform": "native",
+      "target": "ios_simulator_arm64"
+     },
+     "iosSimulatorArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "ios_simulator_arm64"
+     },
+     "iosSimulatorArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "ios_simulator_arm64"
+     },
+     "iosX64ApiElements-published": {
+      "platform": "native",
+      "target": "ios_x64"
+     },
+     "iosX64SourcesElements-published": {
+      "platform": "native",
+      "target": "ios_x64"
+     },
+     "iosX64MetadataElements-published": {
+      "platform": "native",
+      "target": "ios_x64"
+     },
+     "jsApiElements-published": {
+      "platform": "js"
+     },
+     "jsRuntimeElements-published": {
+      "platform": "js"
+     },
+     "jsSourcesElements-published": {
+      "platform": "js"
+     },
+     "jvmApiElements-published": {
+      "platform": "jvm"
+     },
+     "jvmRuntimeElements-published": {
+      "platform": "jvm"
+     },
+     "jvmSourcesElements-published": {
+      "platform": "jvm"
+     },
+     "macosArm64ApiElements-published": {
+      "platform": "native",
+      "target": "macos_arm64"
+     },
+     "macosArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "macos_arm64"
+     },
+     "macosArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "macos_arm64"
+     },
+     "tvosArm64ApiElements-published": {
+      "platform": "native",
+      "target": "tvos_arm64"
+     },
+     "tvosArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "tvos_arm64"
+     },
+     "tvosArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "tvos_arm64"
+     },
+     "tvosSimulatorArm64ApiElements-published": {
+      "platform": "native",
+      "target": "tvos_simulator_arm64"
+     },
+     "tvosSimulatorArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "tvos_simulator_arm64"
+     },
+     "tvosSimulatorArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "tvos_simulator_arm64"
+     },
+     "wasmJsApiElements-published": {
+      "platform": "wasm"
+     },
+     "wasmJsRuntimeElements-published": {
+      "platform": "wasm"
+     },
+     "wasmJsSourcesElements-published": {
+      "platform": "wasm"
+     }
+    }
    }
   ],
   "github": {
@@ -253849,7 +253972,7 @@
    "description": "Firebase Kotlin Multiplatform SDK",
    "stars_count": 1734,
    "watchers_count": 21,
-   "issues_count": 94,
+   "issues_count": 92,
    "forks_count": 202,
    "license": "Apache License 2.0",
    "topics": [
@@ -257367,7 +257490,7 @@
    "description": "Firebase Kotlin Multiplatform SDK",
    "stars_count": 1734,
    "watchers_count": 21,
-   "issues_count": 94,
+   "issues_count": 92,
    "forks_count": 202,
    "license": "Apache License 2.0",
    "topics": [
@@ -257388,8 +257511,8 @@
   "groupId": "dev.gitlive",
   "artifactId": "firebase-auth",
   "path": "dev.gitlive:firebase-auth",
-  "latestVersion": "3.0.0-beta1",
-  "lastUpdated": "20261109124324",
+  "latestVersion": "3.0.0-rc1",
+  "lastUpdated": "20261130051741",
   "versions": [
    {
     "version": "0.1.0-beta",
@@ -260469,6 +260592,117 @@
       "platform": "wasm"
      }
     }
+   },
+   {
+    "version": "3.0.0-rc1",
+    "mpp": true,
+    "gradle": "8.14.3",
+    "kotlin": "2.4.21",
+    "targets": {
+     "metadataApiElements": {
+      "platform": "common"
+     },
+     "metadataSourcesElements": {
+      "platform": "common"
+     },
+     "swiftPMDependenciesMetadataElements": {},
+     "releaseApiElements-published": {
+      "platform": "androidJvm"
+     },
+     "releaseRuntimeElements-published": {
+      "platform": "androidJvm"
+     },
+     "releaseSourcesElements-published": {
+      "platform": "androidJvm"
+     },
+     "iosArm64ApiElements-published": {
+      "platform": "native",
+      "target": "ios_arm64"
+     },
+     "iosArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "ios_arm64"
+     },
+     "iosArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "ios_arm64"
+     },
+     "iosSimulatorArm64ApiElements-published": {
+      "platform": "native",
+      "target": "ios_simulator_arm64"
+     },
+     "iosSimulatorArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "ios_simulator_arm64"
+     },
+     "iosSimulatorArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "ios_simulator_arm64"
+     },
+     "iosX64ApiElements-published": {
+      "platform": "native",
+      "target": "ios_x64"
+     },
+     "iosX64SourcesElements-published": {
+      "platform": "native",
+      "target": "ios_x64"
+     },
+     "iosX64MetadataElements-published": {
+      "platform": "native",
+      "target": "ios_x64"
+     },
+     "jsApiElements-published": {
+      "platform": "js"
+     },
+     "jsRuntimeElements-published": {
+      "platform": "js"
+     },
+     "jsSourcesElements-published": {
+      "platform": "js"
+     },
+     "jvmApiElements-published": {
+      "platform": "jvm"
+     },
+     "jvmRuntimeElements-published": {
+      "platform": "jvm"
+     },
+     "jvmSourcesElements-published": {
+      "platform": "jvm"
+     },
+     "tvosArm64ApiElements-published": {
+      "platform": "native",
+      "target": "tvos_arm64"
+     },
+     "tvosArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "tvos_arm64"
+     },
+     "tvosArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "tvos_arm64"
+     },
+     "tvosSimulatorArm64ApiElements-published": {
+      "platform": "native",
+      "target": "tvos_simulator_arm64"
+     },
+     "tvosSimulatorArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "tvos_simulator_arm64"
+     },
+     "tvosSimulatorArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "tvos_simulator_arm64"
+     },
+     "wasmJsApiElements-published": {
+      "platform": "wasm"
+     },
+     "wasmJsRuntimeElements-published": {
+      "platform": "wasm"
+     },
+     "wasmJsSourcesElements-published": {
+      "platform": "wasm"
+     }
+    }
    }
   ],
   "github": {
@@ -260478,7 +260712,7 @@
    "description": "Firebase Kotlin Multiplatform SDK",
    "stars_count": 1734,
    "watchers_count": 21,
-   "issues_count": 94,
+   "issues_count": 92,
    "forks_count": 202,
    "license": "Apache License 2.0",
    "topics": [
@@ -260499,8 +260733,8 @@
   "groupId": "dev.gitlive",
   "artifactId": "firebase-database",
   "path": "dev.gitlive:firebase-database",
-  "latestVersion": "3.0.0-beta1",
-  "lastUpdated": "20261109125849",
+  "latestVersion": "3.0.0-rc1",
+  "lastUpdated": "20261130052821",
   "versions": [
    {
     "version": "0.1.0-beta",
@@ -263987,6 +264221,129 @@
       "platform": "wasm"
      }
     }
+   },
+   {
+    "version": "3.0.0-rc1",
+    "mpp": true,
+    "gradle": "8.14.3",
+    "kotlin": "2.4.21",
+    "targets": {
+     "metadataApiElements": {
+      "platform": "common"
+     },
+     "metadataSourcesElements": {
+      "platform": "common"
+     },
+     "swiftPMDependenciesMetadataElements": {},
+     "releaseApiElements-published": {
+      "platform": "androidJvm"
+     },
+     "releaseRuntimeElements-published": {
+      "platform": "androidJvm"
+     },
+     "releaseSourcesElements-published": {
+      "platform": "androidJvm"
+     },
+     "iosArm64ApiElements-published": {
+      "platform": "native",
+      "target": "ios_arm64"
+     },
+     "iosArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "ios_arm64"
+     },
+     "iosArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "ios_arm64"
+     },
+     "iosSimulatorArm64ApiElements-published": {
+      "platform": "native",
+      "target": "ios_simulator_arm64"
+     },
+     "iosSimulatorArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "ios_simulator_arm64"
+     },
+     "iosSimulatorArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "ios_simulator_arm64"
+     },
+     "iosX64ApiElements-published": {
+      "platform": "native",
+      "target": "ios_x64"
+     },
+     "iosX64SourcesElements-published": {
+      "platform": "native",
+      "target": "ios_x64"
+     },
+     "iosX64MetadataElements-published": {
+      "platform": "native",
+      "target": "ios_x64"
+     },
+     "jsApiElements-published": {
+      "platform": "js"
+     },
+     "jsRuntimeElements-published": {
+      "platform": "js"
+     },
+     "jsSourcesElements-published": {
+      "platform": "js"
+     },
+     "jvmApiElements-published": {
+      "platform": "jvm"
+     },
+     "jvmRuntimeElements-published": {
+      "platform": "jvm"
+     },
+     "jvmSourcesElements-published": {
+      "platform": "jvm"
+     },
+     "macosArm64ApiElements-published": {
+      "platform": "native",
+      "target": "macos_arm64"
+     },
+     "macosArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "macos_arm64"
+     },
+     "macosArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "macos_arm64"
+     },
+     "tvosArm64ApiElements-published": {
+      "platform": "native",
+      "target": "tvos_arm64"
+     },
+     "tvosArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "tvos_arm64"
+     },
+     "tvosArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "tvos_arm64"
+     },
+     "tvosSimulatorArm64ApiElements-published": {
+      "platform": "native",
+      "target": "tvos_simulator_arm64"
+     },
+     "tvosSimulatorArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "tvos_simulator_arm64"
+     },
+     "tvosSimulatorArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "tvos_simulator_arm64"
+     },
+     "wasmJsApiElements-published": {
+      "platform": "wasm"
+     },
+     "wasmJsRuntimeElements-published": {
+      "platform": "wasm"
+     },
+     "wasmJsSourcesElements-published": {
+      "platform": "wasm"
+     }
+    }
    }
   ],
   "github": {
@@ -263996,7 +264353,7 @@
    "description": "Firebase Kotlin Multiplatform SDK",
    "stars_count": 1734,
    "watchers_count": 21,
-   "issues_count": 94,
+   "issues_count": 92,
    "forks_count": 202,
    "license": "Apache License 2.0",
    "topics": [
@@ -267514,7 +267871,7 @@
    "description": "Firebase Kotlin Multiplatform SDK",
    "stars_count": 1734,
    "watchers_count": 21,
-   "issues_count": 94,
+   "issues_count": 92,
    "forks_count": 202,
    "license": "Apache License 2.0",
    "topics": [
@@ -275499,7 +275856,7 @@
    "description": "A multiplatform expectation library for Kotlin",
    "stars_count": 634,
    "watchers_count": 22,
-   "issues_count": 38,
+   "issues_count": 39,
    "forks_count": 233,
    "license": "European Union Public License 1.2",
    "topics": [
@@ -275585,7 +275942,7 @@
    "description": "A multiplatform expectation library for Kotlin",
    "stars_count": 634,
    "watchers_count": 22,
-   "issues_count": 38,
+   "issues_count": 39,
    "forks_count": 233,
    "license": "European Union Public License 1.2",
    "topics": [
@@ -275784,7 +276141,7 @@
    "description": "A multiplatform expectation library for Kotlin",
    "stars_count": 634,
    "watchers_count": 22,
-   "issues_count": 38,
+   "issues_count": 39,
    "forks_count": 233,
    "license": "European Union Public License 1.2",
    "topics": [
@@ -275939,7 +276296,7 @@
    "description": "A multiplatform expectation library for Kotlin",
    "stars_count": 634,
    "watchers_count": 22,
-   "issues_count": 38,
+   "issues_count": 39,
    "forks_count": 233,
    "license": "European Union Public License 1.2",
    "topics": [
@@ -284177,7 +284534,7 @@
    "full_name": "touchlab/Kermit",
    "html_url": "https://github.com/touchlab/Kermit",
    "description": "Kermit by Touchlab is a Kotlin Multiplatform centralized logging utility. ",
-   "stars_count": 1046,
+   "stars_count": 1047,
    "watchers_count": 12,
    "issues_count": 8,
    "forks_count": 51,
@@ -301575,7 +301932,7 @@
    "full_name": "InsertKoinIO/koin",
    "html_url": "https://github.com/InsertKoinIO/koin",
    "description": "Koin - pragmatic dependency injection for Kotlin & Kotlin Multiplatform. Koin DSL or Koin Annotations (JSR-330), compile safe with the Koin Compiler Plugin.",
-   "stars_count": 10028,
+   "stars_count": 10029,
    "watchers_count": 105,
    "issues_count": 79,
    "forks_count": 795,
@@ -325714,7 +326071,7 @@
    "description": "Kotlin Multiplatform bindings to Skia",
    "stars_count": 2193,
    "watchers_count": 31,
-   "issues_count": 28,
+   "issues_count": 29,
    "forks_count": 212,
    "license": "Apache License 2.0",
    "topics": []
@@ -342178,7 +342535,7 @@
    "full_name": "ajalt/clikt",
    "html_url": "https://github.com/ajalt/clikt",
    "description": "Multiplatform command line interface parsing for Kotlin",
-   "stars_count": 3030,
+   "stars_count": 3031,
    "watchers_count": 12,
    "issues_count": 41,
    "forks_count": 136,
@@ -419893,7 +420250,7 @@
    "stars_count": 142,
    "watchers_count": 1,
    "issues_count": 7,
-   "forks_count": 3,
+   "forks_count": 4,
    "license": "Other",
    "topics": [
     "kotlin",
