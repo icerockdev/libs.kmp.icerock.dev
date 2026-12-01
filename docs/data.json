@@ -289,7 +289,7 @@
    "full_name": "icerockdev/moko-widgets",
    "html_url": "https://github.com/icerockdev/moko-widgets",
    "description": "Multiplatform UI DSL with screen management in common code for mobile (android & ios) Kotlin Multiplatform development",
-   "stars_count": 385,
+   "stars_count": 386,
    "watchers_count": 4,
    "issues_count": 38,
    "forks_count": 31,
@@ -7056,7 +7056,7 @@
    "description": "Resources access for mobile (android & ios) Kotlin Multiplatform development",
    "stars_count": 1354,
    "watchers_count": 14,
-   "issues_count": 166,
+   "issues_count": 167,
    "forks_count": 137,
    "license": "Apache License 2.0",
    "topics": [
@@ -37379,9 +37379,9 @@
    "full_name": "Kotlin/kotlinx.coroutines",
    "html_url": "https://github.com/Kotlin/kotlinx.coroutines",
    "description": "Library support for Kotlin coroutines ",
-   "stars_count": 13818,
-   "watchers_count": 287,
-   "issues_count": 349,
+   "stars_count": 13819,
+   "watchers_count": 288,
+   "issues_count": 347,
    "forks_count": 1954,
    "license": "Apache License 2.0",
    "topics": [
@@ -39226,10 +39226,10 @@
    "full_name": "ktorio/ktor",
    "html_url": "https://github.com/ktorio/ktor",
    "description": "Framework for quickly creating connected applications in Kotlin with minimal effort",
-   "stars_count": 14588,
-   "watchers_count": 186,
-   "issues_count": 137,
-   "forks_count": 1335,
+   "stars_count": 14585,
+   "watchers_count": 185,
+   "issues_count": 134,
+   "forks_count": 1336,
    "license": "Apache License 2.0",
    "topics": [
     "async",
@@ -200544,7 +200544,7 @@
    "full_name": "reduxkotlin/redux-kotlin",
    "html_url": "https://github.com/reduxkotlin/redux-kotlin",
    "description": "Redux implementation for Kotlin (supports multiplatform JVM, native, JS, WASM)",
-   "stars_count": 514,
+   "stars_count": 512,
    "watchers_count": 7,
    "issues_count": 34,
    "forks_count": 37,
@@ -203955,10 +203955,10 @@
    "full_name": "sqldelight/sqldelight",
    "html_url": "https://github.com/sqldelight/sqldelight",
    "description": "SQLDelight - Generates typesafe Kotlin APIs from SQL",
-   "stars_count": 6905,
+   "stars_count": 6906,
    "watchers_count": 118,
    "issues_count": 373,
-   "forks_count": 585,
+   "forks_count": 584,
    "license": "Apache License 2.0",
    "topics": [
     "kotlin-multiplatform",
@@ -207977,7 +207977,7 @@
    "full_name": "badoo/Reaktive",
    "html_url": "https://github.com/badoo/Reaktive",
    "description": "Kotlin multi-platform implementation of Reactive Extensions",
-   "stars_count": 1211,
+   "stars_count": 1212,
    "watchers_count": 23,
    "issues_count": 8,
    "forks_count": 64,
@@ -212724,7 +212724,7 @@
    "full_name": "touchlab/Stately",
    "html_url": "https://github.com/touchlab/Stately",
    "description": "Kotlin Multiplatform State Library",
-   "stars_count": 646,
+   "stars_count": 647,
    "watchers_count": 18,
    "issues_count": 3,
    "forks_count": 40,
@@ -229273,7 +229273,7 @@
    "full_name": "kosi-libs/Kodein",
    "html_url": "https://github.com/kosi-libs/Kodein",
    "description": "Painless Kotlin Dependency Injection",
-   "stars_count": 3335,
+   "stars_count": 3336,
    "watchers_count": 46,
    "issues_count": 6,
    "forks_count": 177,
@@ -241348,7 +241348,7 @@
    "full_name": "Kotlin/kotlinx-atomicfu",
    "html_url": "https://github.com/Kotlin/kotlinx-atomicfu",
    "description": "The idiomatic way to use atomic operations in Kotlin",
-   "stars_count": 1114,
+   "stars_count": 1113,
    "watchers_count": 30,
    "issues_count": 59,
    "forks_count": 87,
@@ -241524,7 +241524,7 @@
    "description": "Kotlin Multiplatform Statemachine library with nice DSL based on Flow from Kotlin Coroutine's.",
    "stars_count": 788,
    "watchers_count": 26,
-   "issues_count": 16,
+   "issues_count": 17,
    "forks_count": 27,
    "license": "Apache License 2.0",
    "topics": [
@@ -253993,8 +253993,8 @@
   "groupId": "dev.gitlive",
   "artifactId": "firebase-firestore",
   "path": "dev.gitlive:firebase-firestore",
-  "latestVersion": "3.0.0-beta1",
-  "lastUpdated": "20261109132315",
+  "latestVersion": "3.0.0-rc1",
+  "lastUpdated": "20261130053929",
   "versions": [
    {
     "version": "0.1.0-beta",
@@ -257364,6 +257364,129 @@
     "mpp": true,
     "gradle": "8.14.3",
     "kotlin": "2.4.20",
+    "targets": {
+     "metadataApiElements": {
+      "platform": "common"
+     },
+     "metadataSourcesElements": {
+      "platform": "common"
+     },
+     "swiftPMDependenciesMetadataElements": {},
+     "releaseApiElements-published": {
+      "platform": "androidJvm"
+     },
+     "releaseRuntimeElements-published": {
+      "platform": "androidJvm"
+     },
+     "releaseSourcesElements-published": {
+      "platform": "androidJvm"
+     },
+     "iosArm64ApiElements-published": {
+      "platform": "native",
+      "target": "ios_arm64"
+     },
+     "iosArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "ios_arm64"
+     },
+     "iosArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "ios_arm64"
+     },
+     "iosSimulatorArm64ApiElements-published": {
+      "platform": "native",
+      "target": "ios_simulator_arm64"
+     },
+     "iosSimulatorArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "ios_simulator_arm64"
+     },
+     "iosSimulatorArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "ios_simulator_arm64"
+     },
+     "iosX64ApiElements-published": {
+      "platform": "native",
+      "target": "ios_x64"
+     },
+     "iosX64SourcesElements-published": {
+      "platform": "native",
+      "target": "ios_x64"
+     },
+     "iosX64MetadataElements-published": {
+      "platform": "native",
+      "target": "ios_x64"
+     },
+     "jsApiElements-published": {
+      "platform": "js"
+     },
+     "jsRuntimeElements-published": {
+      "platform": "js"
+     },
+     "jsSourcesElements-published": {
+      "platform": "js"
+     },
+     "jvmApiElements-published": {
+      "platform": "jvm"
+     },
+     "jvmRuntimeElements-published": {
+      "platform": "jvm"
+     },
+     "jvmSourcesElements-published": {
+      "platform": "jvm"
+     },
+     "macosArm64ApiElements-published": {
+      "platform": "native",
+      "target": "macos_arm64"
+     },
+     "macosArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "macos_arm64"
+     },
+     "macosArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "macos_arm64"
+     },
+     "tvosArm64ApiElements-published": {
+      "platform": "native",
+      "target": "tvos_arm64"
+     },
+     "tvosArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "tvos_arm64"
+     },
+     "tvosArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "tvos_arm64"
+     },
+     "tvosSimulatorArm64ApiElements-published": {
+      "platform": "native",
+      "target": "tvos_simulator_arm64"
+     },
+     "tvosSimulatorArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "tvos_simulator_arm64"
+     },
+     "tvosSimulatorArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "tvos_simulator_arm64"
+     },
+     "wasmJsApiElements-published": {
+      "platform": "wasm"
+     },
+     "wasmJsRuntimeElements-published": {
+      "platform": "wasm"
+     },
+     "wasmJsSourcesElements-published": {
+      "platform": "wasm"
+     }
+    }
+   },
+   {
+    "version": "3.0.0-rc1",
+    "mpp": true,
+    "gradle": "8.14.3",
+    "kotlin": "2.4.21",
     "targets": {
      "metadataApiElements": {
       "platform": "common"
@@ -264374,8 +264497,8 @@
   "groupId": "dev.gitlive",
   "artifactId": "firebase-functions",
   "path": "dev.gitlive:firebase-functions",
-  "latestVersion": "3.0.0-beta1",
-  "lastUpdated": "20261109133012",
+  "latestVersion": "3.0.0-rc1",
+  "lastUpdated": "20261130054903",
   "versions": [
    {
     "version": "0.1.0-beta",
@@ -267745,6 +267868,129 @@
     "mpp": true,
     "gradle": "8.14.3",
     "kotlin": "2.4.20",
+    "targets": {
+     "metadataApiElements": {
+      "platform": "common"
+     },
+     "metadataSourcesElements": {
+      "platform": "common"
+     },
+     "swiftPMDependenciesMetadataElements": {},
+     "releaseApiElements-published": {
+      "platform": "androidJvm"
+     },
+     "releaseRuntimeElements-published": {
+      "platform": "androidJvm"
+     },
+     "releaseSourcesElements-published": {
+      "platform": "androidJvm"
+     },
+     "iosArm64ApiElements-published": {
+      "platform": "native",
+      "target": "ios_arm64"
+     },
+     "iosArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "ios_arm64"
+     },
+     "iosArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "ios_arm64"
+     },
+     "iosSimulatorArm64ApiElements-published": {
+      "platform": "native",
+      "target": "ios_simulator_arm64"
+     },
+     "iosSimulatorArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "ios_simulator_arm64"
+     },
+     "iosSimulatorArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "ios_simulator_arm64"
+     },
+     "iosX64ApiElements-published": {
+      "platform": "native",
+      "target": "ios_x64"
+     },
+     "iosX64SourcesElements-published": {
+      "platform": "native",
+      "target": "ios_x64"
+     },
+     "iosX64MetadataElements-published": {
+      "platform": "native",
+      "target": "ios_x64"
+     },
+     "jsApiElements-published": {
+      "platform": "js"
+     },
+     "jsRuntimeElements-published": {
+      "platform": "js"
+     },
+     "jsSourcesElements-published": {
+      "platform": "js"
+     },
+     "jvmApiElements-published": {
+      "platform": "jvm"
+     },
+     "jvmRuntimeElements-published": {
+      "platform": "jvm"
+     },
+     "jvmSourcesElements-published": {
+      "platform": "jvm"
+     },
+     "macosArm64ApiElements-published": {
+      "platform": "native",
+      "target": "macos_arm64"
+     },
+     "macosArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "macos_arm64"
+     },
+     "macosArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "macos_arm64"
+     },
+     "tvosArm64ApiElements-published": {
+      "platform": "native",
+      "target": "tvos_arm64"
+     },
+     "tvosArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "tvos_arm64"
+     },
+     "tvosArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "tvos_arm64"
+     },
+     "tvosSimulatorArm64ApiElements-published": {
+      "platform": "native",
+      "target": "tvos_simulator_arm64"
+     },
+     "tvosSimulatorArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "tvos_simulator_arm64"
+     },
+     "tvosSimulatorArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "tvos_simulator_arm64"
+     },
+     "wasmJsApiElements-published": {
+      "platform": "wasm"
+     },
+     "wasmJsRuntimeElements-published": {
+      "platform": "wasm"
+     },
+     "wasmJsSourcesElements-published": {
+      "platform": "wasm"
+     }
+    }
+   },
+   {
+    "version": "3.0.0-rc1",
+    "mpp": true,
+    "gradle": "8.14.3",
+    "kotlin": "2.4.21",
     "targets": {
      "metadataApiElements": {
       "platform": "common"
@@ -275856,8 +276102,8 @@
    "description": "A multiplatform expectation library for Kotlin",
    "stars_count": 634,
    "watchers_count": 22,
-   "issues_count": 39,
-   "forks_count": 233,
+   "issues_count": 41,
+   "forks_count": 234,
    "license": "European Union Public License 1.2",
    "topics": [
     "assert",
@@ -275942,8 +276188,8 @@
    "description": "A multiplatform expectation library for Kotlin",
    "stars_count": 634,
    "watchers_count": 22,
-   "issues_count": 39,
-   "forks_count": 233,
+   "issues_count": 41,
+   "forks_count": 234,
    "license": "European Union Public License 1.2",
    "topics": [
     "assert",
@@ -276141,8 +276387,8 @@
    "description": "A multiplatform expectation library for Kotlin",
    "stars_count": 634,
    "watchers_count": 22,
-   "issues_count": 39,
-   "forks_count": 233,
+   "issues_count": 41,
+   "forks_count": 234,
    "license": "European Union Public License 1.2",
    "topics": [
     "assert",
@@ -276296,8 +276542,8 @@
    "description": "A multiplatform expectation library for Kotlin",
    "stars_count": 634,
    "watchers_count": 22,
-   "issues_count": 39,
-   "forks_count": 233,
+   "issues_count": 41,
+   "forks_count": 234,
    "license": "European Union Public License 1.2",
    "topics": [
     "assert",
@@ -304211,7 +304457,7 @@
    "full_name": "oshai/kotlin-logging",
    "html_url": "https://github.com/oshai/kotlin-logging",
    "description": "Lightweight Multiplatform logging framework for Kotlin. A convenient and performant logging facade.",
-   "stars_count": 3107,
+   "stars_count": 3105,
    "watchers_count": 18,
    "issues_count": 4,
    "forks_count": 130,
@@ -305754,7 +306000,7 @@
    "full_name": "Liftric/KVault",
    "html_url": "https://github.com/Liftric/KVault",
    "description": "Secure key-value storage for Kotlin Multiplatform projects.",
-   "stars_count": 315,
+   "stars_count": 316,
    "watchers_count": 4,
    "issues_count": 7,
    "forks_count": 21,
@@ -308930,7 +309176,7 @@
    "description": "Kotlin Multiplatform Bitcoin Library",
    "stars_count": 93,
    "watchers_count": 9,
-   "issues_count": 6,
+   "issues_count": 7,
    "forks_count": 20,
    "license": "Apache License 2.0",
    "topics": [
@@ -325995,7 +326241,7 @@
    "description": "KotlinX multiplatform date/time library",
    "stars_count": 2823,
    "watchers_count": 61,
-   "issues_count": 44,
+   "issues_count": 40,
    "forks_count": 136,
    "license": "Apache License 2.0",
    "topics": [
@@ -326069,9 +326315,9 @@
    "full_name": "JetBrains/skiko",
    "html_url": "https://github.com/JetBrains/skiko",
    "description": "Kotlin Multiplatform bindings to Skia",
-   "stars_count": 2193,
+   "stars_count": 2192,
    "watchers_count": 31,
-   "issues_count": 29,
+   "issues_count": 27,
    "forks_count": 212,
    "license": "Apache License 2.0",
    "topics": []
@@ -336289,10 +336535,10 @@
    "full_name": "JuulLabs/kable",
    "html_url": "https://github.com/JuulLabs/kable",
    "description": "Kotlin Asynchronous Bluetooth Low-Energy",
-   "stars_count": 1206,
+   "stars_count": 1207,
    "watchers_count": 21,
-   "issues_count": 65,
-   "forks_count": 115,
+   "issues_count": 62,
+   "forks_count": 114,
    "license": "Apache License 2.0",
    "topics": [
     "android",
@@ -342535,7 +342781,7 @@
    "full_name": "ajalt/clikt",
    "html_url": "https://github.com/ajalt/clikt",
    "description": "Multiplatform command line interface parsing for Kotlin",
-   "stars_count": 3031,
+   "stars_count": 3029,
    "watchers_count": 12,
    "issues_count": 41,
    "forks_count": 136,
@@ -350666,7 +350912,7 @@
    "stars_count": 250,
    "watchers_count": 5,
    "issues_count": 0,
-   "forks_count": 29,
+   "forks_count": 30,
    "license": "Apache License 2.0",
    "topics": [
     "android",
@@ -357885,7 +358131,7 @@
    "full_name": "Liftric/KVault",
    "html_url": "https://github.com/Liftric/KVault",
    "description": "Secure key-value storage for Kotlin Multiplatform projects.",
-   "stars_count": 315,
+   "stars_count": 316,
    "watchers_count": 4,
    "issues_count": 7,
    "forks_count": 21,
@@ -366145,7 +366391,7 @@
    "description": "A Kotlin multiplatform coroutine-based STOMP client over websockets, with built-in conversions.",
    "stars_count": 278,
    "watchers_count": 3,
-   "issues_count": 15,
+   "issues_count": 16,
    "forks_count": 14,
    "license": "MIT License",
    "topics": [
@@ -458610,7 +458856,7 @@
    "description": "Telegram Bot API wrapper with handy Kotlin DSL.",
    "stars_count": 249,
    "watchers_count": 2,
-   "issues_count": 10,
+   "issues_count": 7,
    "forks_count": 19,
    "license": "Apache License 2.0",
    "topics": [
@@ -484153,8 +484399,8 @@
   "groupId": "io.github.tweener",
   "artifactId": "alarmee",
   "path": "io.github.tweener:alarmee",
-  "latestVersion": "2.7.2",
-  "lastUpdated": "20261024223816",
+  "latestVersion": "2.7.3",
+  "lastUpdated": "20261201094248",
   "versions": [
    {
     "version": "1.0.0",
@@ -487796,6 +488042,94 @@
       "platform": "wasm"
      }
     }
+   },
+   {
+    "version": "2.7.3",
+    "mpp": true,
+    "gradle": "9.6.0",
+    "kotlin": "2.4.21",
+    "targets": {
+     "metadataApiElements": {
+      "platform": "common"
+     },
+     "metadataSourcesElements": {
+      "platform": "common"
+     },
+     "androidApiElements-published": {
+      "platform": "androidJvm"
+     },
+     "androidRuntimeElements-published": {
+      "platform": "androidJvm"
+     },
+     "androidSourcesElements-published": {
+      "platform": "androidJvm"
+     },
+     "iosArm64ApiElements-published": {
+      "platform": "native",
+      "target": "ios_arm64"
+     },
+     "iosArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "ios_arm64"
+     },
+     "iosArm64ResourcesElements-published": {
+      "platform": "native",
+      "target": "ios_arm64"
+     },
+     "iosArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "ios_arm64"
+     },
+     "iosSimulatorArm64ApiElements-published": {
+      "platform": "native",
+      "target": "ios_simulator_arm64"
+     },
+     "iosSimulatorArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "ios_simulator_arm64"
+     },
+     "iosSimulatorArm64ResourcesElements-published": {
+      "platform": "native",
+      "target": "ios_simulator_arm64"
+     },
+     "iosSimulatorArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "ios_simulator_arm64"
+     },
+     "jsApiElements-published": {
+      "platform": "js"
+     },
+     "jsRuntimeElements-published": {
+      "platform": "js"
+     },
+     "jsSourcesElements-published": {
+      "platform": "js"
+     },
+     "jsResourcesElements-published": {
+      "platform": "js"
+     },
+     "jvmApiElements-published": {
+      "platform": "jvm"
+     },
+     "jvmRuntimeElements-published": {
+      "platform": "jvm"
+     },
+     "jvmSourcesElements-published": {
+      "platform": "jvm"
+     },
+     "wasmJsApiElements-published": {
+      "platform": "wasm"
+     },
+     "wasmJsRuntimeElements-published": {
+      "platform": "wasm"
+     },
+     "wasmJsSourcesElements-published": {
+      "platform": "wasm"
+     },
+     "wasmJsResourcesElements-published": {
+      "platform": "wasm"
+     }
+    }
    }
   ],
   "github": {
@@ -487805,7 +488139,7 @@
    "description": "A Kotlin/Compose Multiplatform library to schedule alarms, display local notifications, and handle push notifications on Android and iOS.",
    "stars_count": 319,
    "watchers_count": 2,
-   "issues_count": 5,
+   "issues_count": 6,
    "forks_count": 13,
    "license": "Apache License 2.0",
    "topics": [
