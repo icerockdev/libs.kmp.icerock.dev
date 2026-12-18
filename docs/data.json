@@ -37379,9 +37379,9 @@
    "full_name": "Kotlin/kotlinx.coroutines",
    "html_url": "https://github.com/Kotlin/kotlinx.coroutines",
    "description": "Library support for Kotlin coroutines ",
-   "stars_count": 13824,
+   "stars_count": 13826,
    "watchers_count": 288,
-   "issues_count": 340,
+   "issues_count": 341,
    "forks_count": 1949,
    "license": "Apache License 2.0",
    "topics": [
@@ -37397,8 +37397,8 @@
   "groupId": "io.ktor",
   "artifactId": "ktor-client",
   "path": "io.ktor:ktor-client",
-  "latestVersion": "3.6.2",
-  "lastUpdated": "20261126143931",
+  "latestVersion": "3.6.3",
+  "lastUpdated": "20261217174850",
   "versions": [
    {
     "version": "1.0.0-rc",
@@ -38853,6 +38853,29 @@
     }
    },
    {
+    "version": "3.2.5",
+    "mpp": true,
+    "gradle": "8.14.2",
+    "kotlin": "2.1.21",
+    "targets": {
+     "metadataApiElements": {
+      "platform": "common"
+     },
+     "metadataSourcesElements": {
+      "platform": "common"
+     },
+     "jvmApiElements-published": {
+      "platform": "jvm"
+     },
+     "jvmRuntimeElements-published": {
+      "platform": "jvm"
+     },
+     "jvmSourcesElements-published": {
+      "platform": "jvm"
+     }
+    }
+   },
+   {
     "version": "3.3.0",
     "mpp": true,
     "gradle": "9.0.0",
@@ -38923,6 +38946,29 @@
    },
    {
     "version": "3.3.3",
+    "mpp": true,
+    "gradle": "9.2.1",
+    "kotlin": "2.2.21",
+    "targets": {
+     "metadataApiElements": {
+      "platform": "common"
+     },
+     "metadataSourcesElements": {
+      "platform": "common"
+     },
+     "jvmApiElements-published": {
+      "platform": "jvm"
+     },
+     "jvmRuntimeElements-published": {
+      "platform": "jvm"
+     },
+     "jvmSourcesElements-published": {
+      "platform": "jvm"
+     }
+    }
+   },
+   {
+    "version": "3.3.5",
     "mpp": true,
     "gradle": "9.2.1",
     "kotlin": "2.2.21",
@@ -39060,6 +39106,29 @@
     }
    },
    {
+    "version": "3.4.5",
+    "mpp": true,
+    "gradle": "9.4.0",
+    "kotlin": "2.3.0",
+    "targets": {
+     "metadataApiElements": {
+      "platform": "common"
+     },
+     "metadataSourcesElements": {
+      "platform": "common"
+     },
+     "jvmApiElements-published": {
+      "platform": "jvm"
+     },
+     "jvmRuntimeElements-published": {
+      "platform": "jvm"
+     },
+     "jvmSourcesElements-published": {
+      "platform": "jvm"
+     }
+    }
+   },
+   {
     "version": "3.5.0",
     "mpp": true,
     "gradle": "9.4.1",
@@ -39152,6 +39221,29 @@
     }
    },
    {
+    "version": "3.5.4",
+    "mpp": true,
+    "gradle": "9.6.1",
+    "kotlin": "2.3.21",
+    "targets": {
+     "metadataApiElements": {
+      "platform": "common"
+     },
+     "metadataSourcesElements": {
+      "platform": "common"
+     },
+     "jvmApiElements-published": {
+      "platform": "jvm"
+     },
+     "jvmRuntimeElements-published": {
+      "platform": "jvm"
+     },
+     "jvmSourcesElements-published": {
+      "platform": "jvm"
+     }
+    }
+   },
+   {
     "version": "3.6.0",
     "mpp": true,
     "gradle": "9.7.1",
@@ -39219,6 +39311,29 @@
       "platform": "jvm"
      }
     }
+   },
+   {
+    "version": "3.6.3",
+    "mpp": true,
+    "gradle": "9.9.4",
+    "kotlin": "2.3.21",
+    "targets": {
+     "metadataApiElements": {
+      "platform": "common"
+     },
+     "metadataSourcesElements": {
+      "platform": "common"
+     },
+     "jvmApiElements-published": {
+      "platform": "jvm"
+     },
+     "jvmRuntimeElements-published": {
+      "platform": "jvm"
+     },
+     "jvmSourcesElements-published": {
+      "platform": "jvm"
+     }
+    }
    }
   ],
   "github": {
@@ -39226,10 +39341,10 @@
    "full_name": "ktorio/ktor",
    "html_url": "https://github.com/ktorio/ktor",
    "description": "Framework for quickly creating connected applications in Kotlin with minimal effort",
-   "stars_count": 14598,
+   "stars_count": 14600,
    "watchers_count": 189,
-   "issues_count": 124,
-   "forks_count": 1342,
+   "issues_count": 128,
+   "forks_count": 1344,
    "license": "Apache License 2.0",
    "topics": [
     "async",
@@ -207243,9 +207358,9 @@
    "full_name": "sqldelight/sqldelight",
    "html_url": "https://github.com/sqldelight/sqldelight",
    "description": "SQLDelight - Generates typesafe Kotlin APIs from SQL",
-   "stars_count": 6905,
+   "stars_count": 6906,
    "watchers_count": 118,
-   "issues_count": 372,
+   "issues_count": 368,
    "forks_count": 586,
    "license": "Apache License 2.0",
    "topics": [
@@ -243261,7 +243376,7 @@
    "full_name": "lysine-dev/okio",
    "html_url": "https://github.com/lysine-dev/okio",
    "description": "A modern I/O library for Android, Java, and Kotlin Multiplatform.",
-   "stars_count": 9051,
+   "stars_count": 9050,
    "watchers_count": 263,
    "issues_count": 111,
    "forks_count": 1243,
@@ -244812,7 +244927,7 @@
    "description": "Kotlin Multiplatform Statemachine library with nice DSL based on Flow from Kotlin Coroutine's.",
    "stars_count": 788,
    "watchers_count": 26,
-   "issues_count": 21,
+   "issues_count": 22,
    "forks_count": 27,
    "license": "Apache License 2.0",
    "topics": [
@@ -245518,7 +245633,7 @@
    "full_name": "touchlab/CrashKiOS",
    "html_url": "https://github.com/touchlab/CrashKiOS",
    "description": "Crash reporting for Kotlin/Native iOS applications",
-   "stars_count": 339,
+   "stars_count": 340,
    "watchers_count": 14,
    "issues_count": 4,
    "forks_count": 18,
@@ -252989,8 +253104,8 @@
    "description": ":rocket:  A strongly-typed, caching GraphQL client for the JVM, Android, and Kotlin multiplatform.",
    "stars_count": 3971,
    "watchers_count": 108,
-   "issues_count": 113,
-   "forks_count": 698,
+   "issues_count": 114,
+   "forks_count": 699,
    "license": "MIT License",
    "topics": [
     "android",
@@ -257383,7 +257498,7 @@
    "description": "Firebase Kotlin Multiplatform SDK",
    "stars_count": 1750,
    "watchers_count": 21,
-   "issues_count": 37,
+   "issues_count": 38,
    "forks_count": 203,
    "license": "Apache License 2.0",
    "topics": [
@@ -261147,7 +261262,7 @@
    "description": "Firebase Kotlin Multiplatform SDK",
    "stars_count": 1750,
    "watchers_count": 21,
-   "issues_count": 37,
+   "issues_count": 38,
    "forks_count": 203,
    "license": "Apache License 2.0",
    "topics": [
@@ -264480,7 +264595,7 @@
    "description": "Firebase Kotlin Multiplatform SDK",
    "stars_count": 1750,
    "watchers_count": 21,
-   "issues_count": 37,
+   "issues_count": 38,
    "forks_count": 203,
    "license": "Apache License 2.0",
    "topics": [
@@ -268244,7 +268359,7 @@
    "description": "Firebase Kotlin Multiplatform SDK",
    "stars_count": 1750,
    "watchers_count": 21,
-   "issues_count": 37,
+   "issues_count": 38,
    "forks_count": 203,
    "license": "Apache License 2.0",
    "topics": [
@@ -272008,7 +272123,7 @@
    "description": "Firebase Kotlin Multiplatform SDK",
    "stars_count": 1750,
    "watchers_count": 21,
-   "issues_count": 37,
+   "issues_count": 38,
    "forks_count": 203,
    "license": "Apache License 2.0",
    "topics": [
@@ -279993,8 +280108,8 @@
    "description": "A multiplatform expectation library for Kotlin",
    "stars_count": 636,
    "watchers_count": 22,
-   "issues_count": 39,
-   "forks_count": 239,
+   "issues_count": 35,
+   "forks_count": 238,
    "license": "European Union Public License 1.2",
    "topics": [
     "assert",
@@ -280079,8 +280194,8 @@
    "description": "A multiplatform expectation library for Kotlin",
    "stars_count": 636,
    "watchers_count": 22,
-   "issues_count": 39,
-   "forks_count": 239,
+   "issues_count": 35,
+   "forks_count": 238,
    "license": "European Union Public License 1.2",
    "topics": [
     "assert",
@@ -280278,8 +280393,8 @@
    "description": "A multiplatform expectation library for Kotlin",
    "stars_count": 636,
    "watchers_count": 22,
-   "issues_count": 39,
-   "forks_count": 239,
+   "issues_count": 35,
+   "forks_count": 238,
    "license": "European Union Public License 1.2",
    "topics": [
     "assert",
@@ -280433,8 +280548,8 @@
    "description": "A multiplatform expectation library for Kotlin",
    "stars_count": 636,
    "watchers_count": 22,
-   "issues_count": 39,
-   "forks_count": 239,
+   "issues_count": 35,
+   "forks_count": 238,
    "license": "European Union Public License 1.2",
    "topics": [
     "assert",
@@ -306340,10 +306455,10 @@
    "full_name": "InsertKoinIO/koin",
    "html_url": "https://github.com/InsertKoinIO/koin",
    "description": "Koin - pragmatic dependency injection for Kotlin & Kotlin Multiplatform. Koin DSL or Koin Annotations (JSR-330), compile safe with the Koin Compiler Plugin.",
-   "stars_count": 10029,
+   "stars_count": 10030,
    "watchers_count": 105,
    "issues_count": 81,
-   "forks_count": 797,
+   "forks_count": 799,
    "license": "Apache License 2.0",
    "topics": [
     "android",
@@ -308619,7 +308734,7 @@
    "full_name": "oshai/kotlin-logging",
    "html_url": "https://github.com/oshai/kotlin-logging",
    "description": "Lightweight Multiplatform logging framework for Kotlin. A convenient and performant logging facade.",
-   "stars_count": 3108,
+   "stars_count": 3107,
    "watchers_count": 18,
    "issues_count": 4,
    "forks_count": 130,
@@ -330600,9 +330715,9 @@
    "html_url": "https://github.com/Kotlin/kotlinx-datetime",
    "description": "KotlinX multiplatform date/time library",
    "stars_count": 2826,
-   "watchers_count": 59,
-   "issues_count": 34,
-   "forks_count": 138,
+   "watchers_count": 57,
+   "issues_count": 37,
+   "forks_count": 139,
    "license": "Apache License 2.0",
    "topics": [
     "date",
@@ -330675,10 +330790,10 @@
    "full_name": "JetBrains/skiko",
    "html_url": "https://github.com/JetBrains/skiko",
    "description": "Kotlin Multiplatform bindings to Skia",
-   "stars_count": 2193,
+   "stars_count": 2194,
    "watchers_count": 31,
    "issues_count": 30,
-   "forks_count": 218,
+   "forks_count": 219,
    "license": "Apache License 2.0",
    "topics": []
   },
@@ -341031,7 +341146,7 @@
    "description": "Kotlin Asynchronous Bluetooth Low-Energy",
    "stars_count": 1211,
    "watchers_count": 21,
-   "issues_count": 66,
+   "issues_count": 67,
    "forks_count": 115,
    "license": "Apache License 2.0",
    "topics": [
@@ -347275,7 +347390,7 @@
    "full_name": "ajalt/clikt",
    "html_url": "https://github.com/ajalt/clikt",
    "description": "Multiplatform command line interface parsing for Kotlin",
-   "stars_count": 3027,
+   "stars_count": 3028,
    "watchers_count": 12,
    "issues_count": 44,
    "forks_count": 138,
@@ -483361,7 +483476,7 @@
    "description": "Kotlin asynchronous media loading and caching library for Compose. ",
    "stars_count": 793,
    "watchers_count": 12,
-   "issues_count": 31,
+   "issues_count": 32,
    "forks_count": 29,
    "license": "Apache License 2.0",
    "topics": [
@@ -495390,7 +495505,7 @@
    "description": "Deep Link Handling for Kotlin Multiplatform",
    "stars_count": 180,
    "watchers_count": 2,
-   "issues_count": 12,
+   "issues_count": 11,
    "forks_count": 6,
    "license": "MIT License",
    "topics": [
