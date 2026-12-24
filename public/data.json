@@ -37641,9 +37641,9 @@
    "full_name": "Kotlin/kotlinx.coroutines",
    "html_url": "https://github.com/Kotlin/kotlinx.coroutines",
    "description": "Library support for Kotlin coroutines ",
-   "stars_count": 13835,
+   "stars_count": 13834,
    "watchers_count": 288,
-   "issues_count": 341,
+   "issues_count": 337,
    "forks_count": 1951,
    "license": "Apache License 2.0",
    "topics": [
@@ -39605,8 +39605,8 @@
    "description": "Framework for quickly creating connected applications in Kotlin with minimal effort",
    "stars_count": 14623,
    "watchers_count": 230,
-   "issues_count": 131,
-   "forks_count": 1362,
+   "issues_count": 135,
+   "forks_count": 1361,
    "license": "Apache License 2.0",
    "topics": [
     "async",
@@ -222488,7 +222488,7 @@
    "full_name": "AAkira/Napier",
    "html_url": "https://github.com/AAkira/Napier",
    "description": "Logging library for Kotlin Multiplatform",
-   "stars_count": 1002,
+   "stars_count": 1001,
    "watchers_count": 10,
    "issues_count": 30,
    "forks_count": 43,
@@ -225531,7 +225531,7 @@
    "full_name": "ionspin/kotlin-multiplatform-bignum",
    "html_url": "https://github.com/ionspin/kotlin-multiplatform-bignum",
    "description": "A Kotlin multiplatform library for arbitrary precision arithmetics",
-   "stars_count": 481,
+   "stars_count": 482,
    "watchers_count": 3,
    "issues_count": 23,
    "forks_count": 50,
@@ -237576,8 +237576,8 @@
   "groupId": "com.squareup.okio",
   "artifactId": "okio",
   "path": "com.squareup.okio:okio",
-  "latestVersion": "3.18.2",
-  "lastUpdated": "20260904202127",
+  "latestVersion": "3.19.0",
+  "lastUpdated": "20261223082222",
   "versions": [
    {
     "version": "0.5.0",
@@ -243952,6 +243952,236 @@
     "version": "3.18.2",
     "mpp": true,
     "gradle": "9.6.1",
+    "kotlin": "2.1.21",
+    "targets": {
+     "metadataApiElements": {
+      "platform": "common"
+     },
+     "metadataSourcesElements": {
+      "platform": "common"
+     },
+     "iosArm64ApiElements-published": {
+      "platform": "native",
+      "target": "ios_arm64"
+     },
+     "iosArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "ios_arm64"
+     },
+     "iosArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "ios_arm64"
+     },
+     "iosSimulatorArm64ApiElements-published": {
+      "platform": "native",
+      "target": "ios_simulator_arm64"
+     },
+     "iosSimulatorArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "ios_simulator_arm64"
+     },
+     "iosSimulatorArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "ios_simulator_arm64"
+     },
+     "iosX64ApiElements-published": {
+      "platform": "native",
+      "target": "ios_x64"
+     },
+     "iosX64SourcesElements-published": {
+      "platform": "native",
+      "target": "ios_x64"
+     },
+     "iosX64MetadataElements-published": {
+      "platform": "native",
+      "target": "ios_x64"
+     },
+     "jsApiElements-published": {
+      "platform": "js"
+     },
+     "jsRuntimeElements-published": {
+      "platform": "js"
+     },
+     "jsSourcesElements-published": {
+      "platform": "js"
+     },
+     "jvmApiElements-published": {
+      "platform": "jvm"
+     },
+     "jvmRuntimeElements-published": {
+      "platform": "jvm"
+     },
+     "jvmSourcesElements-published": {
+      "platform": "jvm"
+     },
+     "linuxArm64ApiElements-published": {
+      "platform": "native",
+      "target": "linux_arm64"
+     },
+     "linuxArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "linux_arm64"
+     },
+     "linuxX64ApiElements-published": {
+      "platform": "native",
+      "target": "linux_x64"
+     },
+     "linuxX64SourcesElements-published": {
+      "platform": "native",
+      "target": "linux_x64"
+     },
+     "macosArm64ApiElements-published": {
+      "platform": "native",
+      "target": "macos_arm64"
+     },
+     "macosArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "macos_arm64"
+     },
+     "macosArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "macos_arm64"
+     },
+     "macosX64ApiElements-published": {
+      "platform": "native",
+      "target": "macos_x64"
+     },
+     "macosX64SourcesElements-published": {
+      "platform": "native",
+      "target": "macos_x64"
+     },
+     "macosX64MetadataElements-published": {
+      "platform": "native",
+      "target": "macos_x64"
+     },
+     "mingwX64ApiElements-published": {
+      "platform": "native",
+      "target": "mingw_x64"
+     },
+     "mingwX64SourcesElements-published": {
+      "platform": "native",
+      "target": "mingw_x64"
+     },
+     "tvosArm64ApiElements-published": {
+      "platform": "native",
+      "target": "tvos_arm64"
+     },
+     "tvosArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "tvos_arm64"
+     },
+     "tvosArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "tvos_arm64"
+     },
+     "tvosSimulatorArm64ApiElements-published": {
+      "platform": "native",
+      "target": "tvos_simulator_arm64"
+     },
+     "tvosSimulatorArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "tvos_simulator_arm64"
+     },
+     "tvosSimulatorArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "tvos_simulator_arm64"
+     },
+     "tvosX64ApiElements-published": {
+      "platform": "native",
+      "target": "tvos_x64"
+     },
+     "tvosX64SourcesElements-published": {
+      "platform": "native",
+      "target": "tvos_x64"
+     },
+     "tvosX64MetadataElements-published": {
+      "platform": "native",
+      "target": "tvos_x64"
+     },
+     "wasmJsApiElements-published": {
+      "platform": "wasm"
+     },
+     "wasmJsRuntimeElements-published": {
+      "platform": "wasm"
+     },
+     "wasmJsSourcesElements-published": {
+      "platform": "wasm"
+     },
+     "wasmWasiApiElements-published": {
+      "platform": "wasm"
+     },
+     "wasmWasiRuntimeElements-published": {
+      "platform": "wasm"
+     },
+     "wasmWasiSourcesElements-published": {
+      "platform": "wasm"
+     },
+     "watchosArm32ApiElements-published": {
+      "platform": "native",
+      "target": "watchos_arm32"
+     },
+     "watchosArm32SourcesElements-published": {
+      "platform": "native",
+      "target": "watchos_arm32"
+     },
+     "watchosArm32MetadataElements-published": {
+      "platform": "native",
+      "target": "watchos_arm32"
+     },
+     "watchosArm64ApiElements-published": {
+      "platform": "native",
+      "target": "watchos_arm64"
+     },
+     "watchosArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "watchos_arm64"
+     },
+     "watchosArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "watchos_arm64"
+     },
+     "watchosDeviceArm64ApiElements-published": {
+      "platform": "native",
+      "target": "watchos_device_arm64"
+     },
+     "watchosDeviceArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "watchos_device_arm64"
+     },
+     "watchosDeviceArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "watchos_device_arm64"
+     },
+     "watchosSimulatorArm64ApiElements-published": {
+      "platform": "native",
+      "target": "watchos_simulator_arm64"
+     },
+     "watchosSimulatorArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "watchos_simulator_arm64"
+     },
+     "watchosSimulatorArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "watchos_simulator_arm64"
+     },
+     "watchosX64ApiElements-published": {
+      "platform": "native",
+      "target": "watchos_x64"
+     },
+     "watchosX64SourcesElements-published": {
+      "platform": "native",
+      "target": "watchos_x64"
+     },
+     "watchosX64MetadataElements-published": {
+      "platform": "native",
+      "target": "watchos_x64"
+     }
+    }
+   },
+   {
+    "version": "3.19.0",
+    "mpp": true,
+    "gradle": "9.9.4",
     "kotlin": "2.1.21",
     "targets": {
      "metadataApiElements": {
@@ -253910,7 +254140,7 @@
    "full_name": "apollographql/apollo-kotlin",
    "html_url": "https://github.com/apollographql/apollo-kotlin",
    "description": ":rocket:  A strongly-typed, caching GraphQL client for the JVM, Android, and Kotlin multiplatform.",
-   "stars_count": 3971,
+   "stars_count": 3970,
    "watchers_count": 109,
    "issues_count": 115,
    "forks_count": 699,
@@ -258306,7 +258536,7 @@
    "description": "Firebase Kotlin Multiplatform SDK",
    "stars_count": 1752,
    "watchers_count": 21,
-   "issues_count": 34,
+   "issues_count": 35,
    "forks_count": 203,
    "license": "Apache License 2.0",
    "topics": [
@@ -262070,7 +262300,7 @@
    "description": "Firebase Kotlin Multiplatform SDK",
    "stars_count": 1752,
    "watchers_count": 21,
-   "issues_count": 34,
+   "issues_count": 35,
    "forks_count": 203,
    "license": "Apache License 2.0",
    "topics": [
@@ -265403,7 +265633,7 @@
    "description": "Firebase Kotlin Multiplatform SDK",
    "stars_count": 1752,
    "watchers_count": 21,
-   "issues_count": 34,
+   "issues_count": 35,
    "forks_count": 203,
    "license": "Apache License 2.0",
    "topics": [
@@ -269167,7 +269397,7 @@
    "description": "Firebase Kotlin Multiplatform SDK",
    "stars_count": 1752,
    "watchers_count": 21,
-   "issues_count": 34,
+   "issues_count": 35,
    "forks_count": 203,
    "license": "Apache License 2.0",
    "topics": [
@@ -272931,7 +273161,7 @@
    "description": "Firebase Kotlin Multiplatform SDK",
    "stars_count": 1752,
    "watchers_count": 21,
-   "issues_count": 34,
+   "issues_count": 35,
    "forks_count": 203,
    "license": "Apache License 2.0",
    "topics": [
@@ -280916,7 +281146,7 @@
    "description": "A multiplatform expectation library for Kotlin",
    "stars_count": 636,
    "watchers_count": 22,
-   "issues_count": 36,
+   "issues_count": 37,
    "forks_count": 237,
    "license": "European Union Public License 1.2",
    "topics": [
@@ -281002,7 +281232,7 @@
    "description": "A multiplatform expectation library for Kotlin",
    "stars_count": 636,
    "watchers_count": 22,
-   "issues_count": 36,
+   "issues_count": 37,
    "forks_count": 237,
    "license": "European Union Public License 1.2",
    "topics": [
@@ -281201,7 +281431,7 @@
    "description": "A multiplatform expectation library for Kotlin",
    "stars_count": 636,
    "watchers_count": 22,
-   "issues_count": 36,
+   "issues_count": 37,
    "forks_count": 237,
    "license": "European Union Public License 1.2",
    "topics": [
@@ -281356,7 +281586,7 @@
    "description": "A multiplatform expectation library for Kotlin",
    "stars_count": 636,
    "watchers_count": 22,
-   "issues_count": 36,
+   "issues_count": 37,
    "forks_count": 237,
    "license": "European Union Public License 1.2",
    "topics": [
@@ -307266,7 +307496,7 @@
    "stars_count": 10031,
    "watchers_count": 105,
    "issues_count": 74,
-   "forks_count": 798,
+   "forks_count": 797,
    "license": "Apache License 2.0",
    "topics": [
     "android",
@@ -314558,7 +314788,7 @@
    "description": "Kotlin Multiplatform Bitcoin Library",
    "stars_count": 93,
    "watchers_count": 9,
-   "issues_count": 8,
+   "issues_count": 12,
    "forks_count": 20,
    "license": "Apache License 2.0",
    "topics": [
@@ -332701,9 +332931,9 @@
    "full_name": "Kotlin/kotlinx-datetime",
    "html_url": "https://github.com/Kotlin/kotlinx-datetime",
    "description": "KotlinX multiplatform date/time library",
-   "stars_count": 2828,
+   "stars_count": 2829,
    "watchers_count": 56,
-   "issues_count": 40,
+   "issues_count": 39,
    "forks_count": 141,
    "license": "Apache License 2.0",
    "topics": [
@@ -332779,7 +333009,7 @@
    "description": "Kotlin Multiplatform bindings to Skia",
    "stars_count": 2193,
    "watchers_count": 30,
-   "issues_count": 31,
+   "issues_count": 33,
    "forks_count": 218,
    "license": "Apache License 2.0",
    "topics": []
@@ -343131,7 +343361,7 @@
    "full_name": "JuulLabs/kable",
    "html_url": "https://github.com/JuulLabs/kable",
    "description": "Kotlin Asynchronous Bluetooth Low-Energy",
-   "stars_count": 1212,
+   "stars_count": 1211,
    "watchers_count": 21,
    "issues_count": 70,
    "forks_count": 115,
@@ -373151,7 +373381,7 @@
    "description": "A Kotlin multiplatform coroutine-based STOMP client over websockets, with built-in conversions.",
    "stars_count": 278,
    "watchers_count": 3,
-   "issues_count": 21,
+   "issues_count": 22,
    "forks_count": 14,
    "license": "MIT License",
    "topics": [
@@ -480773,8 +481003,8 @@
   "groupId": "media.kamel",
   "artifactId": "kamel-image",
   "path": "media.kamel:kamel-image",
-  "latestVersion": "1.0.9",
-  "lastUpdated": "20260117014115",
+  "latestVersion": "1.1.0",
+  "lastUpdated": "20261223062831",
   "versions": [
    {
     "version": "0.5.0",
@@ -485454,6 +485684,110 @@
       "platform": "wasm"
      }
     }
+   },
+   {
+    "version": "1.1.0",
+    "mpp": true,
+    "gradle": "9.9.4",
+    "kotlin": "2.5.0",
+    "targets": {
+     "metadataApiElements": {
+      "platform": "common"
+     },
+     "metadataSourcesElements": {
+      "platform": "common"
+     },
+     "androidApiElements-published": {
+      "platform": "androidJvm"
+     },
+     "androidRuntimeElements-published": {
+      "platform": "androidJvm"
+     },
+     "androidSourcesElements-published": {
+      "platform": "androidJvm"
+     },
+     "desktopJvmApiElements-published": {
+      "platform": "jvm"
+     },
+     "desktopJvmRuntimeElements-published": {
+      "platform": "jvm"
+     },
+     "desktopJvmSourcesElements-published": {
+      "platform": "jvm"
+     },
+     "iosArm64ApiElements-published": {
+      "platform": "native",
+      "target": "ios_arm64"
+     },
+     "iosArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "ios_arm64"
+     },
+     "iosArm64ResourcesElements-published": {
+      "platform": "native",
+      "target": "ios_arm64"
+     },
+     "iosArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "ios_arm64"
+     },
+     "iosSimulatorArm64ApiElements-published": {
+      "platform": "native",
+      "target": "ios_simulator_arm64"
+     },
+     "iosSimulatorArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "ios_simulator_arm64"
+     },
+     "iosSimulatorArm64ResourcesElements-published": {
+      "platform": "native",
+      "target": "ios_simulator_arm64"
+     },
+     "iosSimulatorArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "ios_simulator_arm64"
+     },
+     "jsApiElements-published": {
+      "platform": "js"
+     },
+     "jsRuntimeElements-published": {
+      "platform": "js"
+     },
+     "jsSourcesElements-published": {
+      "platform": "js"
+     },
+     "jsResourcesElements-published": {
+      "platform": "js"
+     },
+     "macosArm64ApiElements-published": {
+      "platform": "native",
+      "target": "macos_arm64"
+     },
+     "macosArm64SourcesElements-published": {
+      "platform": "native",
+      "target": "macos_arm64"
+     },
+     "macosArm64ResourcesElements-published": {
+      "platform": "native",
+      "target": "macos_arm64"
+     },
+     "macosArm64MetadataElements-published": {
+      "platform": "native",
+      "target": "macos_arm64"
+     },
+     "wasmJsApiElements-published": {
+      "platform": "wasm"
+     },
+     "wasmJsRuntimeElements-published": {
+      "platform": "wasm"
+     },
+     "wasmJsSourcesElements-published": {
+      "platform": "wasm"
+     },
+     "wasmJsResourcesElements-published": {
+      "platform": "wasm"
+     }
+    }
    }
   ],
   "github": {
@@ -485463,7 +485797,7 @@
    "description": "Kotlin asynchronous media loading and caching library for Compose. ",
    "stars_count": 793,
    "watchers_count": 12,
-   "issues_count": 21,
+   "issues_count": 20,
    "forks_count": 29,
    "license": "Apache License 2.0",
    "topics": [
@@ -491325,7 +491659,7 @@
    "stars_count": 37,
    "watchers_count": 4,
    "issues_count": 4,
-   "forks_count": 4,
+   "forks_count": 5,
    "license": "MIT License",
    "topics": [
     "android",
